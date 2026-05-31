@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+    <style>
+        header {
+            background-color: #104e77;
+            color: white;
+            padding: 1rem;
+            align-items: center;
+            display: flex;
+            font-size: 1.5rem;
+        }
+        header div{
+            display:inline-block;   
+            width:50%
+        }
+          header nav{
+            display:inline-block;   
+            width:50%;
+            text-align:right;
+        }
+
+        .brand {
+            padding-left: 4rem;
+            font-weight: bold;
+            align-items: center;
+            display: flex;
+            font-family: Georgia 'Times New Roman', Times, serif;
+            font-size: 2rem;
+                   background-image: url('data:image/jpeg;base64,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');
+
+            background-size: contain;
+            background-repeat: no-repeat;
+            background-position: left center;
+            text-shadow: 1px 5px 2px #000;
+
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-right: 1rem;
+            padding: 0.5rem;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            align-items: center;
+        }
+
+        p {
+            padding: 1rem;
+            font-size: 1.2rem;
+            line-height: 1.5;
+            background-color: #f4f4f4;
+            margin: 1rem;
+            border-radius: 8px;
+            color: #333;
+        }
+        form {
+            padding: 1rem;
+            background-color: #f4f4f4;
+            margin: 1rem;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: bold;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            width: 100%;
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        select {
+            width: 100%;
+            padding: 0.5rem;
+            margin-bottom: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #104e77;
+            color: white;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #0b3d5c;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+            text-transform: uppercase;
+             font-family:Georgia 'Times New Roman', Times, serif;
+        }
+        h1 {
+            color: #ffffff;
+            background-color: #104e77;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-top: 2rem;
+            text-transform: capitalize;
+        }
+            
+        </style>
+</head>
+
+<body>
+    <header>
+        <div class="brand">CHAMPIONS GYM</div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+            <a href="admissionform.html">Admission Form</a>
+        </nav>
+    </header>
+        <h1>Admission Form</h1>
+        <p>Please fill out the form below to apply for membership at Champions Gym.</p>
+        <form action="admissionform_success.html" method="get">
+            <label for="name">Full Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" required><br><br>
+
+            <label for="membership">Membership Type:</label><br>
+            <select id="membership" name="membership" required>
+                <option value="">Select a membership type</option>
+                <option value="basic">Basic - $30/month</option>
+                <option value="premium">Premium - $50/month</option>
+                <option value="vip">VIP - $80/month</option>
+            </select><br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+</body>
+</html>
